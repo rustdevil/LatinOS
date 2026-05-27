@@ -22,4 +22,5 @@ compile_commands.json
 # ==========================================
 # Bochs execution logs and dumps (often generated when running bochsrc.txt)
 bochsout.txt
+bochslog.txt
 *.log
