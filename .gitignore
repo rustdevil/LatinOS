@@ -1,0 +1,25 @@
+# ==========================================
+# Build Artifacts & Intermediate Objects
+# ==========================================
+# Ignore the entire build directory containing object (.o) and dependency (.d) files
+build/
+
+# Ignore final executable binaries and disk images
+*.elf
+*.iso
+*.img
+*.bin
+
+# ==========================================
+# Editor & Language Server Tooling
+# ==========================================
+# Ignore clangd/ccls compilation database (remove this line if you intentionally want to share it)
+compile_commands.json
+.clangd/
+
+# ==========================================
+# Emulator Logs & Runtime State
+# ==========================================
+# Bochs execution logs and dumps (often generated when running bochsrc.txt)
+bochsout.txt
+*.log

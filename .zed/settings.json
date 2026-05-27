@@ -1,0 +1,21 @@
+{
+  "languages": {
+    "C": {
+      "language_servers": ["clangd"],
+    },
+  },
+  "lsp": {
+    "clangd": {
+      "initialization_options": {
+        "fallbackFlags": ["-Isrc/include"],
+      },
+      "settings": {
+        "arguments": [
+          "--compile-commands-dir=.",
+          "--query-driver=/home/flux/opt/cross/bin/i686-elf-gcc",
+          "--target=i686-pc-none-elf",
+        ],
+      },
+    },
+  },
+}
